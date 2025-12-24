@@ -1,6 +1,6 @@
-# Twitter Element Hider
+# delete-image-edit-button
 
-Twitterで不要な要素を非表示にするChrome/Firefox拡張機能です。
+2025/12/24~Twitterで画像上に表示されるようになった「画像を編集」ボタンが表示されなくなります。
 
 ## インストール方法
 
@@ -8,7 +8,7 @@ Twitterで不要な要素を非表示にするChrome/Firefox拡張機能です�
 1. `chrome://extensions/` を開く
 2. 右上の「デベロッパーモード」をONにする
 3. 「パッケージ化されていない拡張機能を読み込む」をクリック
-4. このフォルダ（twitter-element-hider）を選択
+4. このフォルダ（delete-image-edit-button）を選択
 
 ### Firefox
 1. `about:debugging#/runtime/this-firefox` を開く
