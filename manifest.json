@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Twitter Element Hider",
+  "version": "1.0",
+  "description": "Twitterで不要な要素を非表示にする拡張機能",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://twitter.com/*", "https://x.com/*"],
+      "js": ["content.js"],
+      "css": ["hide.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
